@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kenya cereals open data and a SQL study of the data analyst job market.">
+  <meta name="description" content="Kenya cereals open data, SQL study of the data analyst job market, and Olist e-commerce analysis.">
   <title>Portfolio · Addis</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,8 +36,8 @@
 
     <header class="page-intro"><div class="page">
       <p class="kicker">Portfolio</p>
-      <h1 class="title">Two public projects, with the limit written down.</h1>
-      <p class="lede">Kenya cereals since 2000, and a SQL reading of remote data-analyst postings.</p>
+      <h1 class="title">Three public projects, with the limit written down.</h1>
+      <p class="lede">Kenya cereals since 2000, a SQL reading of remote data-analyst postings, and a full e-commerce pipeline on Olist data.</p>
     </div></header>
     <div class="page">
       <article class="case" id="kenya-cereals">
@@ -70,6 +70,22 @@
           </dl>
           <p class="limit"><strong>Limit.</strong> Remote postings in the file, not a Kenya salary survey and not a personal earnings claim. Niche skills can show a high average on very few roles. The queries are the evidence.</p>
           <p style="margin-top:1rem"><a class="btn btn-line" href="https://github.com/USNA02/SQL_Project_Data_Job_Analysis">View project on GitHub</a></p>
+        </div>
+      </article>
+      <article class="case" id="olist-ecommerce">
+        <div class="mark-panel" style="min-height:16rem;font-size:2rem;padding:1.5rem;text-align:center">Olist<br>E-Commerce</div>
+        <div>
+          <p class="kicker">E-Commerce · PostgreSQL + Streamlit</p>
+          <h2 class="serif case-title">Olist Brazilian E-Commerce Analysis</h2>
+          <p><strong>PostgreSQL · Streamlit · Python</strong></p>
+          <div class="facts"><div class="fact"><strong>96,478</strong><span>Delivered orders</span></div><div class="fact"><strong>R$ 16.15M</strong><span>Total revenue</span></div><div class="fact"><strong>3%</strong><span>Repeat purchase rate</span></div></div>
+          <dl class="beats">
+            <div><dt>Question</dt><dd>What do delivery performance, customer retention, and seller concentration reveal about a real Brazilian marketplace?</dd></div>
+            <div><dt>Method</dt><dd>Raw CSVs landed in staging tables. Cleaned into analysis-ready tables with proper types and derived metrics (delivery days, delay). Analytical views built for orders, products, and sellers. Key questions answered in SQL and surfaced in a Streamlit dashboard.</dd></div>
+            <div><dt>Finding</dt><dd>Only 3% of customers place a second order. Review scores drop from 4.41 to 3.01 once delivery exceeds 21 days. 17.5% of sellers generate 80% of revenue. These are clear levers for retention, logistics, and platform risk.</dd></div>
+          </dl>
+          <p class="limit"><strong>Limit.</strong> Anonymised commercial data from 2016–2018. Not current performance and not a prediction of future results. The queries and dashboard are the evidence.</p>
+          <p style="margin-top:1rem"><a class="btn btn-line" href="https://github.com/USNA02/olist-ecommerce-analysis">View project on GitHub</a></p>
         </div>
       </article>
     </div>
